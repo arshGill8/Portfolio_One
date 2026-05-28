@@ -1,0 +1,54 @@
+.footer {
+  background: var(--bg);
+  border-top: 3px solid #0e0e14;
+  padding: 2rem 2rem 2.5rem;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.line {
+  font-family: var(--display);
+  font-size: 0.95rem;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.star {
+  color: var(--lime);
+  animation: spin 10s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.name {
+  background: var(--pink);
+  color: #0e0e14;
+  padding: 0.15rem 0.45rem;
+  border: 2px solid #0e0e14;
+  box-shadow: 2px 2px 0 0 #0e0e14;
+  transform: rotate(-2deg);
+  display: inline-block;
+}
+
+.tag {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
