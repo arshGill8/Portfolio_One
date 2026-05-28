@@ -1,11 +1,11 @@
 export const projects = [
   {
     id: '01',
-    title: 'Add Your First Project',
-    desc: 'Describe what you built, the problem it solves, and what you learned. Keep it concise and impactful.',
+    title: 'Easy-Lease',
+    desc: 'A streamlined platform that simplifies the leasing process — making it easier to browse, manage, and sign leases online.',
     stack: ['React', 'CSS'],
     demo: '#',
-    repo: '#',
+    repo: 'https://github.com/arshGill8/easy-lease',
   },
   {
     id: '02',
